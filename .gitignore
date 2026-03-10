@@ -1,0 +1,3 @@
+.venv/
+# need the library given by the professor
+requirements.txt
